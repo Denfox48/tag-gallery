@@ -1,0 +1,6 @@
+{
+  "name": "Tag Gallery",
+  "description": "Галерея с отображением только выбранных папок и поиском медиафайлов по тегам (+ТЭГ / -ТЭГ)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
